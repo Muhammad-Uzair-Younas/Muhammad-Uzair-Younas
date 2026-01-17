@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+/* Top Bars */
+.top-bar{
+    text-align: right;
+    padding: 10px 0px 180px 0px;
+}
+
+.top-bar a{
+    text-decoration: none;
+    font-size: large;
+    margin: 0px 40px 0px 0px;
+}
+h2 {
+    text-align: left;
+    margin: 60px 0px 10px 60px;
+    color: brown;
+}
+
+/* General Styling for all three */
+input[type="text"] {
+    margin: 10px 0px 0px 0px;
+    width: 400px;
+    padding: 6px;
+    border-radius: 24px;
+}
+.submit-button {
+    margin: 20px 0px 0px 0px;
+}
+
+input[type="submit"] {
+    background-color: cornflowerblue;
+    color: white;
+    padding: 8px;
+    border: none;
+}
+
+/* Advanced Search Speciffic */
+.row {
+    display: flex;
+}
+label {
+    text-align: left;
+    width: 250px;
+    font-size: larger;
+    margin: 10px 0px 0px 0px;
+}
+#advanced {
+    text-align: right;
+    padding: 10px 0px 30px 0px;
+}
+#advanced-form {
+    margin: 0px 0px 0px 60px;
+    display: block;
+}
+input[type="text"]:hover {
+    box-shadow: 0 1px 6px rgba(32,33,36,.28);
+}

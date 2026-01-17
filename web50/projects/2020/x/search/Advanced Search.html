@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Advanced Search</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="top-bar" id="advanced" >
+        <a href="index.html">Google Search</a>
+        <a href="Image Search.html">Image Search</a>
+    </div>
+
+    <h2>Advanced Search</h2>
+
+    <form id="advanced-form" action="https://www.google.com/search" method="get">
+        <div class="row">
+            <label>All these words:</label>
+            <input type="text" name="as_q">
+        </div>
+
+        <div class="row">
+            <label>This exact word or phrase:</label>
+            <input type="text" name="as_epq">
+        </div>
+
+        <div class="row">
+            <label>Any of these words:</label>
+            <input type="text" name="as_oq">
+        </div>
+
+        <div class="row">
+            <label>None of these words:</label>
+            <input type="text" name="as_eq">
+        </div>
+
+        <div class="submit-button">
+            <input type="submit" value="Advanced Search">
+        </div>
+    </form>
+
+</body>
+</html>
