@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://muhammad-uzair-younas.github.io/Personal-Portfolio-Website/"><b>🌐 Portfolio</b></a> •
-  <a href="https://www.linkedin.com/in/muhammad-uzair-younas-7b34803b3/"><b>💼 LinkedIn</b></a> •
+  <a href="https://www.linkedin.com/in/muhammad-uzair-younas/"><b>💼 LinkedIn</b></a> •
   <a href="https://github.com/Muhammad-Uzair-Younas"><b>🐙 GitHub</b></a>
 </p>
 
@@ -89,7 +89,7 @@ My interests lie at the intersection of **Python Development, Artificial Intelli
 ## 📫 Let's Connect
 
 - 🌐 **Portfolio:** [Muhammad Uzair](https://muhammad-uzair-younas.github.io/Personal-Portfolio-Website/)
-- 💼 **LinkedIn:** [Muhammad Uzair Younas](https://www.linkedin.com/in/muhammad-uzair-younas-7b34803b3/)
+- 💼 **LinkedIn:** [Muhammad Uzair Younas](https://www.linkedin.com/in/muhammad-uzair-younas/)
 - 📧 **Email:** muhammaduzairyounas88@gmail.com
 - 🐙 **GitHub:** [Muhammad-Uzair-Younas](https://github.com/Muhammad-Uzair-Younas)
 
